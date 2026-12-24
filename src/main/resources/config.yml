@@ -1,0 +1,11 @@
+damage: 25.0          # 2 = одно сердце
+distance: 10
+width: 8
+knockback: 1.6
+slow-seconds: 4
+slow-level: 2
+cooldown-seconds: 5
+bubble-seconds: 6
+bubble-height: 6
+bubble-range: 20
+bubble-cooldown-seconds: 20

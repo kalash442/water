@@ -1,0 +1,11 @@
+name: WaterSword
+version: '1.0'
+main: me.watersword.WaterSwordPlugin
+api-version: '1.21'
+commands:
+  watersword:
+    description: Выдать водяной меч
+    permission: watersword.give
+permissions:
+  watersword.give: { default: op }
+  watersword.use: { default: true }
